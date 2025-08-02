@@ -1,0 +1,213 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url('bg1.jpg');
+    background-size: cover;
+}
+#nav{
+    height: 110px;
+    width: 100%;
+    margin-top:-100px;
+
+    gap: 45px;
+    display: flex;
+    padding: 0 135px;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: large;
+    position: fixed; 
+    z-index: 99;
+    color: white;
+}
+#nav img{
+    height: 70px;
+}
+#main{
+    height: 500px;
+     width: 1000px;
+      border: 2px solid black;
+     margin: auto;
+    margin-top: 100px;
+    display: flex;
+    
+}
+#left{
+    height: 500px;
+    width: 499.5px;
+    border: 2px black solid;
+    background-image: url('bg2.jpg');
+       background-size:cover;
+}
+#right{
+    height: 500px;
+    width: 499.5px;
+    border: 2px black solid;
+    background-image: url('bg3.jpg');
+       background-size: cover;
+}
+#hii{
+    font-size: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     margin-left: 35px ;
+     margin-top: 50px;
+     color: white;
+}
+#btn{
+    height: 50px;
+    width: 250px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 80px;
+    margin-left: 110px;
+    background-color: rgb(1, 1, 114);
+    color: white;
+    font-size: 15px;
+    cursor:pointer;
+    
+
+}
+#btn1{
+    cursor:pointer;
+    font-size: 15px;
+    height: 50px;
+    width: 250px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 20px;
+    margin-left: 110px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+#hii2{
+    font-size: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     margin-left: 35px ;
+     margin-top: 50px;
+     color: white;
+
+}
+#form2{
+    display: flex;
+}
+#lab1{
+    color: white;
+    margin-left: 70px;
+  height: 20px;
+    margin-top: 9px;
+}
+#name{
+    color: white;
+kerning:auto;
+    color: white;
+    height: 34px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    border-bottom: 2px solid white;
+    width:200px;
+    width: 150px;
+    margin-left: -70px;
+    margin-top: 35px;
+margin-right: 50px;
+
+}
+
+#lab2{
+    height: 20px;
+    color: white;
+    margin-top: 9px;
+    margin-left:11px ;
+}
+#surname{
+    outline: none;
+    height: 35px;
+    color: white;
+   
+    border-radius: 15px;
+    background-color: transparent;
+    border: none;
+    /* border-radius: 15px; */
+    border-bottom: 2px solid white;
+    width: 150px;
+    margin-left: -91px;
+    margin-top: 34px;
+}
+#email{
+    height: 0px;
+    width: -17px;
+    margin-top: 18px;
+    margin-left: 72px;
+    color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+#ebox{
+    outline: none;
+    height: 36px;
+    width: 370px;
+    margin-top: 8px;
+    background-color: transparent;
+    border: none;
+    /* border-radius: 15px; */
+    border-bottom: 2px solid white;
+    margin-left: 72px;
+    border-radius: 15px;
+    color: white;
+
+}
+#pname1{
+    color: white;
+    margin-left: 70px;
+  height: 20px;
+    margin-top: 19px;
+}
+#pass1{
+    color: white;
+
+    outline: none;
+    border-radius: 15px;
+    background-color: transparent;
+    border: none;
+    /* border-radius: 15px; */
+    border-bottom: 2px solid white;
+    height: 34px;
+    width: 150px;
+    margin-left: 68px;
+    margin-top: -9px;
+    margin-right: 14px;
+}
+#pname2{
+    height: 20px;
+    color: white;
+    margin-top: -68px;
+    margin-left: 292px;
+}
+#pass2{
+    color: white;
+    border-radius: 15px;
+    background-color: transparent;
+    border: none;
+    /* border-radius: 15px; */
+    border-bottom: 2px solid white;
+    height: 35px;
+
+    outline: none;
+    width: 150px;
+    margin-left: 293px;
+    margin-top: -13px;
+}
+#submit{
+    height: 50px;
+    border-radius: 20px;
+    
+    width:300px ;
+    background-color:rgb(11, 43, 220) ;
+    color: white;
+    font-size: large;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 40px;
+    margin-left: 100px;
+    cursor: pointer;
+}
+#submit:hover{
+    background-color: rgb(25, 25, 175);
+}
